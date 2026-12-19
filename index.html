@@ -94,4 +94,36 @@
         </div>
       </div>
     </section>
+    <section class="order-section section-pad" id="order">
+      <div class="container order-layout">
+        <div class="order-copy">
+          <p class="eyebrow">SAVE SOMETHING GOOD</p>
+          <h2>Your next favourite<br>is just a <em>click away.</em></h2>
+          <p>Place a little order for pickup. We'll have it wrapped and waiting.</p>
+          <p class="contact-note">Questions? Say hello at <a href="mailto:hello@hearthandcrumb.example">hello@hearthandcrumb.example</a></p>
+        </div>
+        <form class="order-form" action="mailto:hello@hearthandcrumb.example" method="post" enctype="text/plain">
+          <div class="form-row">
+            <label for="name">Your name<input id="name" name="name" type="text" placeholder="Jane Baker" autocomplete="name" required></label>
+            <label for="email">Email address<input id="email" name="email" type="email" placeholder="jane@email.com" autocomplete="email" required></label>
+          </div>
+          <div class="form-row">
+            <label for="product">What can we bake for you?
+              <select id="product" name="product" required>
+                <option value="">Choose a favourite</option><option>Butter croissant</option><option>Country sourdough</option><option>Cardamom bun</option><option>Seeded rye</option><option>Pain au chocolat</option>
+              </select>
+            </label>
+            <label for="quantity">Quantity<input id="quantity" name="quantity" type="number" min="1" max="30" value="1" required></label>
+          </div>
+          <label for="message">A little note <span class="optional">(optional)</span><textarea id="message" name="message" rows="3" placeholder="Pickup day, special request..."></textarea></label>
+          <button class="button button-dark submit-button" type="submit">Send my order <span aria-hidden="true">↗</span></button>
+          <p class="form-disclaimer">Demo form: submission opens your email app. Connect a form service for live orders.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><a class="logo" href="#home">hearth<span>&</span>crumb<span class="logo-dot">.</span></a><p>Slow mornings. Good bread. Always.</p><p>© 2026 Hearth & Crumb</p></div>
+  </footer>
 </body>
